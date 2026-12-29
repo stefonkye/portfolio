@@ -161,7 +161,7 @@ export function AureyCaseStudy() {
           <div className={styles.sectionHeading}>
             <p className={styles.eyebrow}>03 / Alignment Reports</p>
             <h2 id="alignment-title">Reflection beyond the conversation.</h2>
-            <p>I built a report covering the past week. It compares stated priorities with everyday choices. It can surface strengths, blind spots, recurring obstacles and gaps between intentions and actions.</p>
+            <p>I built a report covering the previous seven days. It compares stated priorities with everyday choices. It can surface strengths, blind spots, recurring obstacles and gaps between intentions and actions.</p>
             <p>Aurey pairs your roles in priority order with up to 60 of the past week’s newest memories. If the week is empty, it looks back further. A saved evidence snapshot lets you inspect the memories cited for each observation.</p>
             <p>The ring shows the model’s 0–100 estimate of alignment, not progress over time. Confidence labels apply to individual observations.</p>
             <p>I tested report generation in production and reviewed how Aurey brings together stated priorities, conversational observations, supporting memories, and confidence indicators into a structured reflection.</p>

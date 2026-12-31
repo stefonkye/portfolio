@@ -33,7 +33,7 @@ export function Nav() {
             onClick={() => setOpen(false)}>{link.label}</Link>
         ))}
         <Link className="nav-cta" href="/contact" aria-current={path === '/contact' ? 'page' : undefined}
-          onClick={() => setOpen(false)}>Let’s talk <ArrowUpRight size={14}/></Link>
+          onClick={() => setOpen(false)}>Contact <ArrowUpRight size={14}/></Link>
       </nav>
     </header>
   );

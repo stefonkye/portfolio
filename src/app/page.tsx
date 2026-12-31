@@ -42,7 +42,7 @@ export default async function Home() {
           <p className="hero-statement">I build complete software products and the systems needed to make them reliable.</p>
           <div className="hero-actions">
             <Link className="button button-primary" href="/projects">Explore my work <ArrowRight size={16} /></Link>
-            <Link className="button button-quiet" href="/contact">Get in touch <ArrowUpRight size={15} /></Link>
+            <Link className="button button-quiet" href="/contact">Contact me <ArrowUpRight size={15} /></Link>
           </div>
         </div>
         <div className="hero-art" aria-label="Portrait of Stefon Kye with animated orbital accents">
@@ -104,7 +104,7 @@ export default async function Home() {
       <section className="section-wrap close-section">
         <p className="eyebrow">HAVE A GOOD PROBLEM?</p>
         <h2>Let’s make something<br /><span className="accent-text">work beautifully.</span></h2>
-        <Link href="/contact" className="button button-primary">Start a conversation <ArrowUpRight size={16} /></Link>
+        <Link href="/contact" className="button button-primary">Contact me <ArrowUpRight size={16} /></Link>
       </section>
     </div>
   );

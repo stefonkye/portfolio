@@ -1,0 +1,17 @@
+.contactPage {
+  width: min(100%, 680px);
+  margin-inline: auto;
+}
+
+.intro {
+  text-align: center;
+}
+
+.intro :global(.subpage-lead) {
+  margin-inline: auto;
+}
+
+.card {
+  width: 100%;
+  margin-inline: auto;
+}
